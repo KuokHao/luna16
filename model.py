@@ -51,12 +51,12 @@ for epoch in range(max_epochs):
     for batch_data in train_loader:
         step += 1
         inputs = batch_data["image"].to(device)
-        labels = batch_data["label"].t, enabled=use_ampo(device)
+        labels = batch_data["label"].to(device)
 
         # forward pass, compute loss, and backpropagation with mixed precision
         optimizer.zero_grad()
 
-        with torch.amp.autocast("cuda"):
+        with torch.amp.autocast("cuda", enabled=use_amp):
             outputs = model(inputs)
             loss = loss_function(outputs, labels)
 
