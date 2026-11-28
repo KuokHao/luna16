@@ -77,7 +77,7 @@ for subset in SUBSETS:
         else:
             skipped_no_nodules += 1
 
-        # save the  numpy mask back into simpleITK and copy CT's origin, spacing and direction
+        # save the  numpy mask back into si        python -c "import torch; print(torch.cuda.is_available())"mpleITK and copy CT's origin, spacing and direction
         mask_img = sitk.GetImageFromArray(mask)
         mask_img.CopyInformation(ct_img)
         sitk.WriteImage(mask_img, out_path)
