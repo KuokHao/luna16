@@ -12,8 +12,7 @@
 set -e
 
 source /etc/profile.d/modules.sh
-source /etc/profile.d/conda.sh
 module load CUDA
+source venv/bin/activate
 
-source "$HOME/venvs/luna16/bin/activate"
 python vnet.py

@@ -1,0 +1,8 @@
+torch
+monai
+numpy
+pandas
+scipy
+matplotlib
+SimpleITK
+itk
