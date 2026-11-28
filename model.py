@@ -9,7 +9,7 @@ from monai.transforms import Activations, AsDiscrete, Compose
 from monai.data import decollate_batch
 from dataset import train_loader, val_loader, PATCH_SIZE
 
-BEST_MODEL_PATH = Path(__file__).resolve().parent / "best_model.pth"
+BEST_MODEL_PATH = Path(__file__).resolve().parent / "models" / "vnet_best.pth"
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 use_amp = device.type == "cuda"
@@ -94,5 +94,6 @@ for epoch in range(max_epochs):
 
             if mean_dice > best_metric:
                 best_metric = mean_dice
+                BEST_MODEL_PATH.parent.mkdir(parents=True, exist_ok=True)
                 torch.save(model.state_dict(), BEST_MODEL_PATH)
                 print(f"New best model saved to {BEST_MODEL_PATH} with Dice: {best_metric:.4f}")

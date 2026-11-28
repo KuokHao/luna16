@@ -15,4 +15,5 @@ source /etc/profile.d/modules.sh
 source /etc/profile.d/conda.sh
 module load CUDA
 
-python3.14 model.py
+source "$HOME/venvs/luna16/bin/activate"
+python vnet.py
