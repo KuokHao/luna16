@@ -1,17 +1,17 @@
 #!/bin/bash
-#SBATCH --job-name=luna16-masks
-#SBATCH --output=preprocess-%j.out
-#SBATCH --error=preprocess-%j.err
-#SBATCH --time=12:00:00
-#SBATCH --cpus-per-task=4
-#SBATCH --mem=32G
-# Replace the next line with the partition your cluster account can use.
-#SBATCH --partition=teach
+#SBATCH --job-name=luna-prep
+#SBATCH --partition=tiger
+#SBATCH --cpus-per-task=8
+#SBATCH --mem-per-cpu=3000
+#SBATCH --time=06:00:00
+#SBATCH --mail-type=END,FAIL,TIME_LIMIT_80
+#SBATCH --output=prep_%j.out
+#SBATCH --error=prep_%j.err
 
-set -euo pipefail
+set -e
 
-cd "$SLURM_SUBMIT_DIR"
+source /etc/profile.d/modules.sh
+source venv/bin/activate
 
-source "$HOME/venvs/luna16/bin/activate"
 python mask_annotations.py
 python dataset.py

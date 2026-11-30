@@ -12,8 +12,9 @@
 set -e
 
 source /etc/profile.d/modules.sh
-module load CUDA
 
-source "$HOME/venvs/luna16/bin/activate"
+module load CUDA 
+
+source venv/bin/activate
 
 python evaluation.py
