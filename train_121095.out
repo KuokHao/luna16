@@ -1,0 +1,91 @@
+Train: 712 | Val: 88 | Test: 88
+Epoch [1/50], Loss: 1.8284
+Epoch [2/50], Loss: 1.8071
+Validation Dice: 0.0001
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.0001
+Epoch [3/50], Loss: 1.7828
+Epoch [4/50], Loss: 1.7560
+Validation Dice: 0.0001
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.0001
+Epoch [5/50], Loss: 1.7287
+Epoch [6/50], Loss: 1.7004
+Validation Dice: 0.0019
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.0019
+Epoch [7/50], Loss: 1.6722
+Epoch [8/50], Loss: 1.6444
+Validation Dice: 0.0117
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.0117
+Epoch [9/50], Loss: 1.6168
+Epoch [10/50], Loss: 1.5901
+Validation Dice: 0.0548
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.0548
+Epoch [11/50], Loss: 1.5634
+Epoch [12/50], Loss: 1.5371
+Validation Dice: 0.1011
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.1011
+Epoch [13/50], Loss: 1.5123
+Epoch [14/50], Loss: 1.4870
+Validation Dice: 0.1268
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.1268
+Epoch [15/50], Loss: 1.4636
+Epoch [16/50], Loss: 1.4397
+Validation Dice: 0.1157
+Epoch [17/50], Loss: 1.4179
+Epoch [18/50], Loss: 1.3962
+Validation Dice: 0.1855
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.1855
+Epoch [19/50], Loss: 1.3760
+Epoch [20/50], Loss: 1.3555
+Validation Dice: 0.1605
+Epoch [21/50], Loss: 1.3356
+Epoch [22/50], Loss: 1.3174
+Validation Dice: 0.1382
+Epoch [23/50], Loss: 1.2992
+Epoch [24/50], Loss: 1.2824
+Validation Dice: 0.1077
+Epoch [25/50], Loss: 1.2658
+Epoch [26/50], Loss: 1.2498
+Validation Dice: 0.1916
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.1916
+Epoch [27/50], Loss: 1.2339
+Epoch [28/50], Loss: 1.2183
+Validation Dice: 0.2211
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.2211
+Epoch [29/50], Loss: 1.2044
+Epoch [30/50], Loss: 1.1907
+Validation Dice: 0.2230
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.2230
+Epoch [31/50], Loss: 1.1770
+Epoch [32/50], Loss: 1.1650
+Validation Dice: 0.2274
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.2274
+Epoch [33/50], Loss: 1.1530
+Epoch [34/50], Loss: 1.1379
+Validation Dice: 0.2721
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.2721
+Epoch [35/50], Loss: 1.1280
+Epoch [36/50], Loss: 1.1180
+Validation Dice: 0.2262
+Epoch [37/50], Loss: 1.1060
+Epoch [38/50], Loss: 1.0944
+Validation Dice: 0.1812
+Epoch [39/50], Loss: 1.0853
+Epoch [40/50], Loss: 1.0749
+Validation Dice: 0.2227
+Epoch [41/50], Loss: 1.0638
+Epoch [42/50], Loss: 1.0542
+Validation Dice: 0.2591
+Epoch [43/50], Loss: 1.0449
+Epoch [44/50], Loss: 1.0332
+Validation Dice: 0.2923
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.2923
+Epoch [45/50], Loss: 1.0287
+Epoch [46/50], Loss: 1.0178
+Validation Dice: 0.3141
+New best model saved to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth with Dice: 0.3141
+Epoch [47/50], Loss: 1.0044
+Epoch [48/50], Loss: 0.9972
+Validation Dice: 0.2351
+Epoch [49/50], Loss: 0.9961
+Epoch [50/50], Loss: 0.9845
+Validation Dice: 0.2755

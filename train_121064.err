@@ -1,0 +1,218 @@
+monai.transforms.spatial.dictionary Orientationd.__init__:labels: Current default value of argument `labels=(('L', 'R'), ('P', 'A'), ('I', 'S'))` was changed in version None from `labels=(('L', 'R'), ('P', 'A'), ('I', 'S'))` to `labels=None`. Default value changed to None meaning that the transform now uses the 'space' of a meta-tensor, if applicable, to determine appropriate axis labels.
+Num foregrounds 0, Num backgrounds 28771200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 36288000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 41212800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 26811900, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 48859200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 43804800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 88466000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 30456080, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 25920256, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 44193600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 36645200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 38491200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 51487839, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 29593600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 47680000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 24106789, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 58388400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 33177200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 39322500, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 35142400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 44193600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 30105600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 32452200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 29937600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 34680000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 38263600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 46352400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 52128400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 26571600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 44160000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 42897600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 48617800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 34333200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 55016400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 29694900, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 28774400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 41731200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 38232000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 44355600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 52088224, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 26092924, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 37195200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 49123872, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 29520000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 64986789, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 45829400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 48937500, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 36182800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 40305600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 42630000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 40576400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 33639600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 33280000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 52000000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 69052500, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 35687550, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 36676800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 41472000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 23975028, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 40046400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 43732500, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 47641200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 30060072, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 27910224, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 52960000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 40911129, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 27723906, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 29118300, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 33432300, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 72793600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 30003200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 41212800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 41990400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 55360000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 38263600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 31027200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 47093600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 27450000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 46086300, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 43675200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 47520000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 34603200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 69052500, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 44390400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 45313900, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 26885475, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 27090000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 49240400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 29478016, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 28440000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 26860911, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 47520000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 52960000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 27999628, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 26624000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 52128400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 39009600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 42439000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 28440000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 38880000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 30634000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 36288000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 38620800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 42897600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 27837100, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 35121600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 41990400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 43464400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 21834496, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 51906096, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 47796400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 67478292, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 28830000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 30412800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 34918400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 29863556, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 48859200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 23244800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 25558400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 26419200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 42897600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 27049400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 26100000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 30555936, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 58879136, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 39787200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 38148000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 17983940, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 39528000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 49363402, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 56950400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 35026800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 77218659, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 34412400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 36872500, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 39857400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 40659300, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 70792856, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 34217600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 34420638, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 45100800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 54299700, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 25912386, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 27676800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 42379200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 30561300, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 33436800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 50345100, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 70857600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 33541200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 31581000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 46080000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 49420900, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 34412400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 37570000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 53046400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 30515200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 51194616, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 33728544, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 24205050, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 31647671, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 27540000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 38032400, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 27177904, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 28846300, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 38268864, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 48951600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 35469450, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 29028692, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 51695200, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 25740000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 40575600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 49047518, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 31955502, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 38263600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 42622272, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 35225600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 37916800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 30561300, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 31744512, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 54674946, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 34102000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 26190000, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Traceback (most recent call last):
+  File "/tia/lab-share/u5619062/LUNA16/luna16/vnet.py", line 51, in <module>
+    for batch_data in train_loader:
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/dataloader.py", line 734, in __next__
+    data = self._next_data()
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/dataloader.py", line 1489, in _next_data
+    return self._process_data(data, worker_id)
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/dataloader.py", line 1551, in _process_data
+    data.reraise()
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/_utils.py", line 769, in reraise
+    raise exception
+AttributeError: Caught AttributeError in DataLoader worker process 1.
+Original Traceback (most recent call last):
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/fetch.py", line 55, in fetch
+    return self.collate_fn(data)
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/monai/data/utils.py", line 484, in list_data_collate
+    ret = collate_fn(data)
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/collate.py", line 398, in default_collate
+    return collate(batch, collate_fn_map=default_collate_fn_map)
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/collate.py", line 171, in collate
+    {
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/collate.py", line 172, in <dictcomp>
+    key: collate(
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/collate.py", line 155, in collate
+    return collate_fn_map[elem_type](batch, collate_fn_map=collate_fn_map)
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/collate.py", line 269, in collate_tensor_fn
+    numel = sum(x.numel() for x in batch)
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/collate.py", line 269, in <genexpr>
+    numel = sum(x.numel() for x in batch)
+AttributeError: 'numpy.ndarray' object has no attribute 'numel'
+
+Num foregrounds 0, Num backgrounds 37713600, unable to generate class balanced samples, setting `pos_ratio` to 0.

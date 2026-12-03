@@ -78,6 +78,8 @@ train_transforms = Compose([
     RandFlipd(keys=["image", "label"], prob=0.5, spatial_axis=0),
     RandFlipd(keys=["image", "label"], prob=0.5, spatial_axis=1),
     RandRotate90d(keys=["image", "label"], prob=0.5, max_k=3),
+    # Cache misses return these coords as ndarray but cache hits as Tensor; mixed batches break collate.
+    EnsureTyped(keys=["foreground_start_coord", "foreground_end_coord"]),
     EnsureTyped(keys=["image", "label"], dtype=torch.float32),
 ])
 

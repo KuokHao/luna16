@@ -1,6 +1,7 @@
 #!/bin/bash
 #SBATCH --job-name=luna-vnet
-#SBATCH --partition=gecko
+#SBATCH --partition=tia-a100
+#SBATCH --account=tia
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=12
 #SBATCH --gres=gpu:1
@@ -12,7 +13,13 @@
 set -e
 
 source /etc/profile.d/modules.sh
-module load CUDA
 source venv/bin/activate
+
+export XDG_CACHE_HOME=/tia/lab-share/u5619062/LUNA16/.cache
+export TORCH_HOME=$XDG_CACHE_HOME/torch
+export MPLCONFIGDIR=$XDG_CACHE_HOME/matplotlib
+export TMPDIR=/tia/lab-share/u5619062/LUNA16/tmp
+mkdir -p "$XDG_CACHE_HOME" "$TMPDIR"
+export PYTHONUNBUFFERED=1
 
 python vnet.py

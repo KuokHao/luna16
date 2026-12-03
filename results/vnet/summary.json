@@ -1,0 +1,35 @@
+{
+  "model_name": "vnet",
+  "num_test_scans": 88,
+  "total_gt_nodules": 105,
+  "params_total": 45593892,
+  "params_trainable": 45593892,
+  "peak_vram_mb": 3506.07,
+  "mean_inference_time_sec": 1.3619506237611694,
+  "mean_dice_pos_scans": 0.26810158744959506,
+  "mean_iou_pos_scans": 0.18685566978055543,
+  "mean_hd95_mm_pos_scans": 187.34753857628775,
+  "hd95_undefined_positive_scans": 0,
+  "cpm": 0.04960021586922869,
+  "cpm_method": "Approximate: mask-derived nodules; irrelevant findings are not excluded.",
+  "lesion_candidate_threshold": 0.1,
+  "froc_sensitivity_at_fp": {
+    "0.125": 0.002733870166020479,
+    "0.25": 0.005467740332040958,
+    "0.5": 0.010935480664081915,
+    "1.0": 0.02187096132816383,
+    "2.0": 0.04374192265632766,
+    "4.0": 0.08748384531265532,
+    "8.0": 0.17496769062531065
+  },
+  "lesion_metrics_at_0.5": {
+    "threshold": 0.5,
+    "tp": 58,
+    "fp": 1796,
+    "fn": 47,
+    "sensitivity": 0.5523809523809524,
+    "precision": 0.03128371089536138,
+    "f1": 0.05921388463501786,
+    "fps_per_scan": 20.40909090909091
+  }
+}
