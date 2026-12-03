@@ -1,3 +1,4 @@
+import argparse
 import json
 import time
 from pathlib import Path
@@ -272,22 +273,52 @@ def evaluate_model(model, model_name, test_loader, device, output_root=Path(__fi
           f"FP/scan@0.5: {lesion_05['fps_per_scan']:.2f}")
     return summary
 
+def load_model(model_name, device):
+    model_path = Path(__file__).resolve().parent / "models" / f"{model_name}_best.pth"
+    if model_name == "vista3d":
+        from vista3d import build_model
+
+        return build_model(model_path).to(device)
+
+    if model_name == "swinunetr":
+        from monai.networks.nets import SwinUNETR
+
+        model = SwinUNETR(
+            in_channels=1,
+            out_channels=1,
+            feature_size=48,
+            drop_rate=0.0,
+            attn_drop_rate=0.0,
+            dropout_path_rate=0.1,
+            use_checkpoint=True,
+        )
+    elif model_name == "vnet":
+        from monai.networks.nets import VNet
+
+        model = VNet(
+            spatial_dims=3,
+            in_channels=1,
+            out_channels=1,
+            act=("elu", {"inplace": True}),
+            dropout_prob_down=0.5,
+            dropout_prob_up=(0.5, 0.5),
+        )
+    else:
+        raise ValueError(f"Unknown model: {model_name}")
+
+    model.load_state_dict(torch.load(model_path, map_location="cpu", weights_only=True))
+    return model.to(device)
+
+
 if __name__ == "__main__":
-    from monai.networks.nets import VNet
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--model", choices=("vnet", "swinunetr", "vista3d"), default="vnet")
+    args = parser.parse_args()
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
     test_ds = Dataset(data=test_files, transform=val_transforms)
     test_loader = DataLoader(test_ds, batch_size=1, shuffle=False, num_workers=2, pin_memory=True)
 
-    model = VNet(
-        spatial_dims=3,
-        in_channels=1,
-        out_channels=1,
-        act=("elu", {"inplace": True}),
-        dropout_prob_down=0.5,
-        dropout_prob_up=(0.5, 0.5),
-    ).to(device)
-    model.load_state_dict(torch.load(Path(__file__).resolve().parent / "models" / "vnet_best.pth", map_location=device))
-
-    evaluate_model(model, model_name="vnet", test_loader=test_loader, device=device)
+    model = load_model(args.model, device)
+    evaluate_model(model, model_name=args.model, test_loader=test_loader, device=device)

@@ -6,3 +6,8 @@ scipy
 matplotlib
 SimpleITK
 itk
+nibabel
+einops
+requests
+pyyaml
+huggingface_hub

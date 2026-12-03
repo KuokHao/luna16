@@ -1,4 +1,0 @@
-Traceback (most recent call last):
-  File "/dcs/24/u5619062/luna16/mask_annotations.py", line 3, in <module>
-    import numpy as np
-ModuleNotFoundError: No module named 'numpy'

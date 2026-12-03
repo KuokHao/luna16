@@ -1,11 +1,11 @@
 import time
 from pathlib import Path
 import torch
-from monai.networks.nets import swin_unetr
+from monai.networks.nets import SwinUNETR
 from monai.losses import DiceCELoss
 from monai.metrics import DiceMetric
 from monai.inferers import sliding_window_inference
-from monai.transforms import Activations, AsDiscrete, compose
+from monai.transforms import Activations, AsDiscrete, Compose
 from monai.data import decollate_batch
 from dataset import train_loader, val_loader, PATCH_SIZE
 
@@ -14,13 +14,13 @@ BEST_MODEL_PATH = Path(__file__).resolve().parent / "models" / "swinunetr_best.p
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 use_amp = device.type == "cuda"
 
-model = swin_unetr(
+model = SwinUNETR(
     in_channels = 1,
     out_channels = 1,
     feature_size = 48,
     drop_rate = 0.0,
     attn_drop_rate = 0.0,
-    dropout_patth_rate = 0.1,
+    dropout_path_rate = 0.1,
     use_checkpoint = True,
 ).to(device)
 
@@ -34,7 +34,7 @@ scaler = torch.amp.GradScaler("cuda", enabled=use_amp)
 
 dice_metric = DiceMetric(include_background=False, reduction="mean")
 
-post_pred = compose([Activations(sigmoid=True), AsDiscrete(threshold=0.5)])
+post_pred = Compose([Activations(sigmoid=True), AsDiscrete(threshold=0.5)])
 
 max_epochs = 50
 val_interval = 2

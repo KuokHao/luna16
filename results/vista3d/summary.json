@@ -1,0 +1,35 @@
+{
+  "model_name": "vista3d",
+  "num_test_scans": 88,
+  "total_gt_nodules": 105,
+  "params_total": 217964982,
+  "params_trainable": 217964982,
+  "peak_vram_mb": 4858.39,
+  "mean_inference_time_sec": 3.2137550893185107,
+  "mean_dice_pos_scans": 0.0,
+  "mean_iou_pos_scans": 0.0,
+  "mean_hd95_mm_pos_scans": null,
+  "hd95_undefined_positive_scans": 59,
+  "cpm": 0.0,
+  "cpm_method": "Approximate: mask-derived nodules; irrelevant findings are not excluded.",
+  "lesion_candidate_threshold": 0.1,
+  "froc_sensitivity_at_fp": {
+    "0.125": 0.0,
+    "0.25": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0,
+    "4.0": 0.0,
+    "8.0": 0.0
+  },
+  "lesion_metrics_at_0.5": {
+    "threshold": 0.5,
+    "tp": 0,
+    "fp": 0,
+    "fn": 105,
+    "sensitivity": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "fps_per_scan": 0.0
+  }
+}

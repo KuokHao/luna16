@@ -1,0 +1,39 @@
+monai.transforms.spatial.dictionary Orientationd.__init__:labels: Current default value of argument `labels=(('L', 'R'), ('P', 'A'), ('I', 'S'))` was changed in version None from `labels=(('L', 'R'), ('P', 'A'), ('I', 'S'))` to `labels=None`. Default value changed to None meaning that the transform now uses the 'space' of a meta-tensor, if applicable, to determine appropriate axis labels.
+Num foregrounds 0, Num backgrounds 46086300, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 37916800, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 40911129, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Traceback (most recent call last):
+  File "/tia/lab-share/u5619062/LUNA16/luna16/swinunetr.py", line 56, in <module>
+    for batch_data in train_loader:
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/dataloader.py", line 734, in __next__
+    data = self._next_data()
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/dataloader.py", line 1516, in _next_data
+    return self._process_data(data, worker_id)
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/dataloader.py", line 1551, in _process_data
+    data.reraise()
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/_utils.py", line 769, in reraise
+    raise exception
+AttributeError: Caught AttributeError in DataLoader worker process 0.
+Original Traceback (most recent call last):
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/worker.py", line 349, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/fetch.py", line 55, in fetch
+    return self.collate_fn(data)
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/monai/data/utils.py", line 484, in list_data_collate
+    ret = collate_fn(data)
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/collate.py", line 398, in default_collate
+    return collate(batch, collate_fn_map=default_collate_fn_map)
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/collate.py", line 171, in collate
+    {
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/collate.py", line 172, in <dictcomp>
+    key: collate(
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/collate.py", line 155, in collate
+    return collate_fn_map[elem_type](batch, collate_fn_map=collate_fn_map)
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/collate.py", line 269, in collate_tensor_fn
+    numel = sum(x.numel() for x in batch)
+  File "/tia/lab-share/u5619062/LUNA16/luna16/venv/lib64/python3.9/site-packages/torch/utils/data/_utils/collate.py", line 269, in <genexpr>
+    numel = sum(x.numel() for x in batch)
+AttributeError: 'numpy.ndarray' object has no attribute 'numel'
+
+Num foregrounds 0, Num backgrounds 42897600, unable to generate class balanced samples, setting `pos_ratio` to 0.
+Num foregrounds 0, Num backgrounds 39009600, unable to generate class balanced samples, setting `pos_ratio` to 0.
