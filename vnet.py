@@ -1,6 +1,7 @@
 from pathlib import Path
 
 import torch
+import torch.nn as nn
 from monai.networks.nets import VNet
 from monai.losses import DiceCELoss
 from monai.metrics import DiceMetric
@@ -14,17 +15,27 @@ BEST_MODEL_PATH = Path(__file__).resolve().parent / "models" / "vnet_best.pth"
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 use_amp = device.type == "cuda"
 
+def replace_bn_with_in(module: nn.Module) -> None:
+    """Swap BatchNorm3d -> InstanceNorm3d to prevent patch vs full scan distribution shift"""
+    for name, child in module.named_children():
+        if isinstance(child, nn.BatchNorm3):
+            setattr(module, name, nn.InstanceNorm3d(child.num_features, affine = True))
+        else:
+            replace_bn_with_in(child)
+
 model = VNet(
     spatial_dims = 3,
     in_channels = 1,
     out_channels = 1,
     act = ("elu", {"inplace": True}),
-    dropout_prob_down = 0.5,
-    dropout_prob_up = (0.5, 0.5),
-).to(device)
+    dropout_prob_down = 0.1,
+    dropout_prob_up = (0.1, 0.1),
+)
+replace_bn_with_in(model)
+model = model.to(device)
 
 # combine dice and binary cross entropy loss (sigmoid is true because our VNET outputs raw logits)
-loss_function = DiceCELoss(sigmoid=True, squared_pred=True)
+loss_function = DiceFocalLoss()
 
 # optimizer & mixed precision scaler
 optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4, weight_decay = 1e-5)
