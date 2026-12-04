@@ -1,0 +1,7 @@
+Train: 712 | Val: 88 | Test: 88
+MedNeXt-B (k=3) initialized on cuda | Params: 10.51M total (10.51M trainable) | AMP: torch.bfloat16
+Epoch [  1/150] | Loss: 0.9523 | LR: 0.000280 | Time: 217.4s
+Epoch [  2/150] | Loss: 0.7026 | LR: 0.000460 | Time: 199.9s
+  -> Val Pos-Scan Dice: 0.2074 | Global Dice: 0.2613 | Neg-Scan FP Voxels: 195.7 | Score: 0.2236 (654.9s)
+  [*] Saved new best MedNeXt-B to /tia/lab-share/u5619062/LUNA16/luna16/models/mednext_best.pth (Score: 0.2236, Pos-Scan Dice: 0.2074)
+Epoch [  3/150] | Loss: 0.5692 | LR: 0.000640 | Time: 200.5s

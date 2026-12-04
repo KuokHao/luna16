@@ -1,0 +1,4 @@
+epoch,train_loss,lr,val_pos_dice,val_global_dice,val_neg_fp_voxels,val_selection_score
+1,0.952325,0.00028,,,,
+2,0.702598,0.00046,0.207397,0.261295,195.68,0.223567
+3,0.569217,0.00064,,,,

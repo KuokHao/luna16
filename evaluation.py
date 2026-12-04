@@ -1,7 +1,7 @@
 """
 Evaluation script for 3D lung nodule segmentation & detection on LUNA16.
 
-What this script measures for a trained model (V-Net, SwinUNETR, or VISTA3D):
+What this script measures for a trained model (V-Net, SwinUNETR, VISTA3D, or MedNeXt):
 1. Voxel-level segmentation metrics on positive scans (Dice, IoU, HD95 in mm).
 2. Lesion-level detection metrics at a fixed probability threshold of 0.5
    (TP, FP, FN, Sensitivity, Precision, F1, and FPs/scan).
@@ -13,6 +13,7 @@ Usage:
     python evaluation.py --model vnet
     python evaluation.py --model swinunetr
     python evaluation.py --model vista3d
+    python evaluation.py --model mednext
 """
 
 from __future__ import annotations
@@ -93,6 +94,12 @@ def load_model(model_name: str, device: torch.device) -> nn.Module:
         from vnet import build_vnet
 
         model = build_vnet()
+    elif model_name == "mednext":
+        # Import the exact MedNeXt-B (k=3) builder used in mednext.py so state_dict
+        # keys match; in model.eval() mode it returns a single full-res logit tensor.
+        from mednext import build_mednext
+
+        model = build_mednext()
     else:
         raise ValueError(f"Unknown model: {model_name}")
 
@@ -565,7 +572,11 @@ def evaluate_model(
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Evaluate a trained LUNA16 3D model.")
-    parser.add_argument("--model", choices=("vnet", "swinunetr", "vista3d"), default="vnet")
+    parser.add_argument(
+        "--model",
+        choices=("vnet", "swinunetr", "vista3d", "mednext"),
+        default="vnet",
+    )
     args = parser.parse_args()
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
