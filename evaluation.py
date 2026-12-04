@@ -388,7 +388,14 @@ def evaluate_model(
     per_scan_rows: list[dict] = []
     inference_times: list[float] = []
 
-    if device.type == "cuda":
+    use_amp = device.type == "cuda"
+    amp_dtype = (
+        torch.bfloat16
+        if (use_amp and torch.cuda.is_bf16_supported())
+        else torch.float16
+    )
+
+    if use_amp:
         torch.cuda.reset_peak_memory_stats(device)
 
     with torch.no_grad():
@@ -399,13 +406,13 @@ def evaluate_model(
 
             # Synchronize CUDA before/after inference because GPU kernels run
             # asynchronously; otherwise perf_counter() only times kernel launch.
-            if device.type == "cuda":
+            if use_amp:
                 torch.cuda.synchronize()
             t0 = time.perf_counter()
 
             # Sliding-window inference runs the 96x96x96 patch model across the
             # entire 3D CT scan; Gaussian blending smooths seams between patches.
-            with torch.amp.autocast("cuda", enabled=(device.type == "cuda")):
+            with torch.amp.autocast("cuda", dtype=amp_dtype, enabled=use_amp):
                 logits = sliding_window_inference(
                     inputs,
                     PATCH_SIZE,
