@@ -1,0 +1,105 @@
+Train: 712 | Val: 88 | Test: 88
+VISTA3D loaded on cuda (AMP dtype: torch.bfloat16) | Total: 217.96M | Trainable (auto branch): 196.39M
+[Stage 1] Freezing pretrained encoder for first 2 epoch(s) to warm up head.
+  Shape check: input (8, 1, 96, 96, 96) -> logits (8, 1, 96, 96, 96)
+Epoch [ 1/60] | Loss: 0.5024 | LR (enc/head): 9.33e-06/4.67e-05 | scale=0.999, bias=-0.000 | Time: 148.7s
+Epoch [ 2/60] | Loss: 0.4222 | LR (enc/head): 1.47e-05/7.33e-05 | scale=0.998, bias=-0.000 | Time: 145.3s
+  -> Val Pos-Scan Dice: 0.2421 | Global Dice: 0.3331 | Neg-Scan FP Voxels: 89.5 | Mean Peak Prob: 0.741 | Score: 0.2694 (597.7s)
+  [*] Saved new best VISTA3D to /tia/lab-share/u5619062/LUNA16/luna16/models/vista3d_best.pth (Score: 0.2694, Pos-Scan Dice: 0.2421)
+[Stage 2] Unfroze pretrained 3D CT encoder for full discriminative fine-tuning.
+Epoch [ 3/60] | Loss: 0.3465 | LR (enc/head): 2.00e-05/1.00e-04 | scale=0.995, bias=-0.001 | Time: 198.9s
+Epoch [ 4/60] | Loss: 0.3359 | LR (enc/head): 2.00e-05/9.99e-05 | scale=0.991, bias=-0.001 | Time: 198.0s
+  -> Val Pos-Scan Dice: 0.4683 | Global Dice: 0.6178 | Neg-Scan FP Voxels: 386.4 | Mean Peak Prob: 0.900 | Score: 0.5131 (589.5s)
+  [*] Saved new best VISTA3D to /tia/lab-share/u5619062/LUNA16/luna16/models/vista3d_best.pth (Score: 0.5131, Pos-Scan Dice: 0.4683)
+Epoch [ 5/60] | Loss: 0.3024 | LR (enc/head): 1.99e-05/9.97e-05 | scale=0.988, bias=-0.001 | Time: 198.4s
+Epoch [ 6/60] | Loss: 0.2892 | LR (enc/head): 1.99e-05/9.93e-05 | scale=0.985, bias=-0.001 | Time: 197.8s
+  -> Val Pos-Scan Dice: 0.5051 | Global Dice: 0.6172 | Neg-Scan FP Voxels: 249.9 | Mean Peak Prob: 0.893 | Score: 0.5387 (589.5s)
+  [*] Saved new best VISTA3D to /tia/lab-share/u5619062/LUNA16/luna16/models/vista3d_best.pth (Score: 0.5387, Pos-Scan Dice: 0.5051)
+Epoch [ 7/60] | Loss: 0.2625 | LR (enc/head): 1.98e-05/9.88e-05 | scale=0.983, bias=-0.002 | Time: 198.1s
+Epoch [ 8/60] | Loss: 0.2656 | LR (enc/head): 1.96e-05/9.81e-05 | scale=0.980, bias=-0.002 | Time: 197.9s
+  -> Val Pos-Scan Dice: 0.3956 | Global Dice: 0.5054 | Neg-Scan FP Voxels: 26.1 | Mean Peak Prob: 0.761 | Score: 0.4285 (589.4s)
+Epoch [ 9/60] | Loss: 0.2435 | LR (enc/head): 1.95e-05/9.73e-05 | scale=0.978, bias=-0.002 | Time: 198.1s
+Epoch [10/60] | Loss: 0.2499 | LR (enc/head): 1.93e-05/9.64e-05 | scale=0.976, bias=-0.002 | Time: 199.0s
+  -> Val Pos-Scan Dice: 0.5176 | Global Dice: 0.6295 | Neg-Scan FP Voxels: 359.9 | Mean Peak Prob: 0.905 | Score: 0.5512 (590.0s)
+  [*] Saved new best VISTA3D to /tia/lab-share/u5619062/LUNA16/luna16/models/vista3d_best.pth (Score: 0.5512, Pos-Scan Dice: 0.5176)
+Epoch [11/60] | Loss: 0.2595 | LR (enc/head): 1.91e-05/9.53e-05 | scale=0.975, bias=-0.003 | Time: 198.4s
+Epoch [12/60] | Loss: 0.2327 | LR (enc/head): 1.89e-05/9.40e-05 | scale=0.973, bias=-0.003 | Time: 198.2s
+  -> Val Pos-Scan Dice: 0.4892 | Global Dice: 0.6374 | Neg-Scan FP Voxels: 390.5 | Mean Peak Prob: 0.857 | Score: 0.5336 (589.2s)
+Epoch [13/60] | Loss: 0.2380 | LR (enc/head): 1.86e-05/9.27e-05 | scale=0.972, bias=-0.003 | Time: 198.3s
+Epoch [14/60] | Loss: 0.2327 | LR (enc/head): 1.83e-05/9.12e-05 | scale=0.971, bias=-0.004 | Time: 198.7s
+  -> Val Pos-Scan Dice: 0.4449 | Global Dice: 0.6281 | Neg-Scan FP Voxels: 181.5 | Mean Peak Prob: 0.713 | Score: 0.4998 (589.6s)
+Epoch [15/60] | Loss: 0.2362 | LR (enc/head): 1.80e-05/8.96e-05 | scale=0.969, bias=-0.004 | Time: 198.7s
+Epoch [16/60] | Loss: 0.2099 | LR (enc/head): 1.77e-05/8.78e-05 | scale=0.968, bias=-0.004 | Time: 198.4s
+  -> Val Pos-Scan Dice: 0.4848 | Global Dice: 0.5609 | Neg-Scan FP Voxels: 697.1 | Mean Peak Prob: 0.903 | Score: 0.5077 (589.4s)
+Epoch [17/60] | Loss: 0.2284 | LR (enc/head): 1.73e-05/8.60e-05 | scale=0.967, bias=-0.004 | Time: 197.9s
+Epoch [18/60] | Loss: 0.2359 | LR (enc/head): 1.69e-05/8.40e-05 | scale=0.966, bias=-0.005 | Time: 199.7s
+  -> Val Pos-Scan Dice: 0.5431 | Global Dice: 0.6491 | Neg-Scan FP Voxels: 364.1 | Mean Peak Prob: 0.780 | Score: 0.5749 (589.7s)
+  [*] Saved new best VISTA3D to /tia/lab-share/u5619062/LUNA16/luna16/models/vista3d_best.pth (Score: 0.5749, Pos-Scan Dice: 0.5431)
+Epoch [19/60] | Loss: 0.2179 | LR (enc/head): 1.65e-05/8.20e-05 | scale=0.964, bias=-0.005 | Time: 197.8s
+Epoch [20/60] | Loss: 0.2205 | LR (enc/head): 1.61e-05/7.98e-05 | scale=0.964, bias=-0.006 | Time: 198.2s
+  -> Val Pos-Scan Dice: 0.5152 | Global Dice: 0.6036 | Neg-Scan FP Voxels: 494.5 | Mean Peak Prob: 0.791 | Score: 0.5417 (589.3s)
+Epoch [21/60] | Loss: 0.2102 | LR (enc/head): 1.57e-05/7.76e-05 | scale=0.963, bias=-0.006 | Time: 198.7s
+Epoch [22/60] | Loss: 0.2230 | LR (enc/head): 1.52e-05/7.53e-05 | scale=0.961, bias=-0.006 | Time: 197.8s
+  -> Val Pos-Scan Dice: 0.4987 | Global Dice: 0.6537 | Neg-Scan FP Voxels: 262.3 | Mean Peak Prob: 0.841 | Score: 0.5452 (589.2s)
+Epoch [23/60] | Loss: 0.2027 | LR (enc/head): 1.48e-05/7.29e-05 | scale=0.961, bias=-0.006 | Time: 198.3s
+Epoch [24/60] | Loss: 0.2214 | LR (enc/head): 1.43e-05/7.04e-05 | scale=0.960, bias=-0.007 | Time: 197.7s
+  -> Val Pos-Scan Dice: 0.5563 | Global Dice: 0.6841 | Neg-Scan FP Voxels: 57.3 | Mean Peak Prob: 0.834 | Score: 0.5946 (590.0s)
+  [*] Saved new best VISTA3D to /tia/lab-share/u5619062/LUNA16/luna16/models/vista3d_best.pth (Score: 0.5946, Pos-Scan Dice: 0.5563)
+Epoch [25/60] | Loss: 0.2082 | LR (enc/head): 1.38e-05/6.79e-05 | scale=0.959, bias=-0.007 | Time: 198.0s
+Epoch [26/60] | Loss: 0.2070 | LR (enc/head): 1.33e-05/6.53e-05 | scale=0.958, bias=-0.007 | Time: 198.1s
+  -> Val Pos-Scan Dice: 0.5121 | Global Dice: 0.6798 | Neg-Scan FP Voxels: 131.9 | Mean Peak Prob: 0.682 | Score: 0.5624 (589.8s)
+Epoch [27/60] | Loss: 0.1853 | LR (enc/head): 1.28e-05/6.27e-05 | scale=0.958, bias=-0.007 | Time: 198.3s
+Epoch [28/60] | Loss: 0.1906 | LR (enc/head): 1.23e-05/6.00e-05 | scale=0.957, bias=-0.007 | Time: 198.4s
+  -> Val Pos-Scan Dice: 0.5247 | Global Dice: 0.6870 | Neg-Scan FP Voxels: 178.6 | Mean Peak Prob: 0.772 | Score: 0.5734 (589.3s)
+Epoch [29/60] | Loss: 0.1942 | LR (enc/head): 1.18e-05/5.73e-05 | scale=0.957, bias=-0.008 | Time: 197.9s
+Epoch [30/60] | Loss: 0.1858 | LR (enc/head): 1.13e-05/5.46e-05 | scale=0.957, bias=-0.008 | Time: 198.2s
+  -> Val Pos-Scan Dice: 0.5483 | Global Dice: 0.6634 | Neg-Scan FP Voxels: 179.1 | Mean Peak Prob: 0.827 | Score: 0.5828 (589.3s)
+Epoch [31/60] | Loss: 0.1860 | LR (enc/head): 1.08e-05/5.19e-05 | scale=0.956, bias=-0.008 | Time: 197.8s
+Epoch [32/60] | Loss: 0.1846 | LR (enc/head): 1.02e-05/4.91e-05 | scale=0.955, bias=-0.008 | Time: 198.3s
+  -> Val Pos-Scan Dice: 0.5250 | Global Dice: 0.6341 | Neg-Scan FP Voxels: 343.6 | Mean Peak Prob: 0.843 | Score: 0.5577 (589.3s)
+Epoch [33/60] | Loss: 0.1800 | LR (enc/head): 9.72e-06/4.64e-05 | scale=0.956, bias=-0.008 | Time: 197.8s
+Epoch [34/60] | Loss: 0.1807 | LR (enc/head): 9.20e-06/4.37e-05 | scale=0.955, bias=-0.008 | Time: 197.6s
+  -> Val Pos-Scan Dice: 0.5553 | Global Dice: 0.6794 | Neg-Scan FP Voxels: 45.6 | Mean Peak Prob: 0.764 | Score: 0.5925 (589.8s)
+Epoch [35/60] | Loss: 0.1897 | LR (enc/head): 8.68e-06/4.10e-05 | scale=0.955, bias=-0.008 | Time: 197.7s
+Epoch [36/60] | Loss: 0.1875 | LR (enc/head): 8.17e-06/3.83e-05 | scale=0.955, bias=-0.008 | Time: 198.2s
+  -> Val Pos-Scan Dice: 0.5251 | Global Dice: 0.6482 | Neg-Scan FP Voxels: 451.8 | Mean Peak Prob: 0.905 | Score: 0.5621 (589.5s)
+Epoch [37/60] | Loss: 0.1728 | LR (enc/head): 7.66e-06/3.57e-05 | scale=0.955, bias=-0.009 | Time: 198.1s
+Epoch [38/60] | Loss: 0.1799 | LR (enc/head): 7.17e-06/3.31e-05 | scale=0.954, bias=-0.009 | Time: 198.5s
+  -> Val Pos-Scan Dice: 0.5380 | Global Dice: 0.6759 | Neg-Scan FP Voxels: 26.0 | Mean Peak Prob: 0.731 | Score: 0.5794 (589.2s)
+Epoch [39/60] | Loss: 0.1708 | LR (enc/head): 6.68e-06/3.06e-05 | scale=0.954, bias=-0.009 | Time: 198.2s
+Epoch [40/60] | Loss: 0.1795 | LR (enc/head): 6.21e-06/2.81e-05 | scale=0.954, bias=-0.009 | Time: 197.6s
+  -> Val Pos-Scan Dice: 0.5276 | Global Dice: 0.7134 | Neg-Scan FP Voxels: 174.8 | Mean Peak Prob: 0.701 | Score: 0.5833 (589.9s)
+Epoch [41/60] | Loss: 0.1675 | LR (enc/head): 5.75e-06/2.58e-05 | scale=0.954, bias=-0.008 | Time: 198.1s
+Epoch [42/60] | Loss: 0.1791 | LR (enc/head): 5.30e-06/2.34e-05 | scale=0.954, bias=-0.009 | Time: 198.4s
+  -> Val Pos-Scan Dice: 0.5198 | Global Dice: 0.7041 | Neg-Scan FP Voxels: 149.4 | Mean Peak Prob: 0.721 | Score: 0.5751 (589.7s)
+Epoch [43/60] | Loss: 0.1754 | LR (enc/head): 4.87e-06/2.12e-05 | scale=0.954, bias=-0.009 | Time: 197.7s
+Epoch [44/60] | Loss: 0.1609 | LR (enc/head): 4.46e-06/1.90e-05 | scale=0.954, bias=-0.009 | Time: 198.2s
+  -> Val Pos-Scan Dice: 0.5526 | Global Dice: 0.6960 | Neg-Scan FP Voxels: 177.4 | Mean Peak Prob: 0.822 | Score: 0.5956 (589.7s)
+  [*] Saved new best VISTA3D to /tia/lab-share/u5619062/LUNA16/luna16/models/vista3d_best.pth (Score: 0.5956, Pos-Scan Dice: 0.5526)
+Epoch [45/60] | Loss: 0.1643 | LR (enc/head): 4.07e-06/1.70e-05 | scale=0.954, bias=-0.009 | Time: 197.3s
+Epoch [46/60] | Loss: 0.1627 | LR (enc/head): 3.69e-06/1.50e-05 | scale=0.954, bias=-0.009 | Time: 197.7s
+  -> Val Pos-Scan Dice: 0.5498 | Global Dice: 0.7011 | Neg-Scan FP Voxels: 185.7 | Mean Peak Prob: 0.746 | Score: 0.5951 (589.6s)
+Epoch [47/60] | Loss: 0.1661 | LR (enc/head): 3.34e-06/1.32e-05 | scale=0.954, bias=-0.009 | Time: 197.9s
+Epoch [48/60] | Loss: 0.1587 | LR (enc/head): 3.00e-06/1.14e-05 | scale=0.954, bias=-0.009 | Time: 198.3s
+  -> Val Pos-Scan Dice: 0.5350 | Global Dice: 0.6923 | Neg-Scan FP Voxels: 198.5 | Mean Peak Prob: 0.768 | Score: 0.5822 (589.5s)
+Epoch [49/60] | Loss: 0.1649 | LR (enc/head): 2.69e-06/9.82e-06 | scale=0.954, bias=-0.009 | Time: 198.0s
+Epoch [50/60] | Loss: 0.1580 | LR (enc/head): 2.41e-06/8.33e-06 | scale=0.954, bias=-0.009 | Time: 197.9s
+  -> Val Pos-Scan Dice: 0.5502 | Global Dice: 0.6941 | Neg-Scan FP Voxels: 226.8 | Mean Peak Prob: 0.790 | Score: 0.5933 (589.2s)
+Epoch [51/60] | Loss: 0.1613 | LR (enc/head): 2.14e-06/6.97e-06 | scale=0.954, bias=-0.009 | Time: 198.0s
+Epoch [52/60] | Loss: 0.1524 | LR (enc/head): 1.91e-06/5.73e-06 | scale=0.954, bias=-0.009 | Time: 197.2s
+  -> Val Pos-Scan Dice: 0.5508 | Global Dice: 0.6943 | Neg-Scan FP Voxels: 171.1 | Mean Peak Prob: 0.782 | Score: 0.5938 (589.4s)
+Epoch [53/60] | Loss: 0.1587 | LR (enc/head): 1.70e-06/4.64e-06 | scale=0.954, bias=-0.009 | Time: 198.3s
+Epoch [54/60] | Loss: 0.1585 | LR (enc/head): 1.51e-06/3.68e-06 | scale=0.954, bias=-0.009 | Time: 198.4s
+  -> Val Pos-Scan Dice: 0.5633 | Global Dice: 0.6941 | Neg-Scan FP Voxels: 209.7 | Mean Peak Prob: 0.796 | Score: 0.6026 (590.0s)
+  [*] Saved new best VISTA3D to /tia/lab-share/u5619062/LUNA16/luna16/models/vista3d_best.pth (Score: 0.6026, Pos-Scan Dice: 0.5633)
+Epoch [55/60] | Loss: 0.1560 | LR (enc/head): 1.36e-06/2.87e-06 | scale=0.954, bias=-0.009 | Time: 198.1s
+Epoch [56/60] | Loss: 0.1515 | LR (enc/head): 1.23e-06/2.20e-06 | scale=0.954, bias=-0.009 | Time: 198.0s
+  -> Val Pos-Scan Dice: 0.5687 | Global Dice: 0.6955 | Neg-Scan FP Voxels: 199.2 | Mean Peak Prob: 0.806 | Score: 0.6068 (589.3s)
+  [*] Saved new best VISTA3D to /tia/lab-share/u5619062/LUNA16/luna16/models/vista3d_best.pth (Score: 0.6068, Pos-Scan Dice: 0.5687)
+Epoch [57/60] | Loss: 0.1546 | LR (enc/head): 1.13e-06/1.68e-06 | scale=0.954, bias=-0.009 | Time: 197.7s
+Epoch [58/60] | Loss: 0.1486 | LR (enc/head): 1.06e-06/1.30e-06 | scale=0.954, bias=-0.009 | Time: 198.1s
+  -> Val Pos-Scan Dice: 0.5614 | Global Dice: 0.6993 | Neg-Scan FP Voxels: 174.2 | Mean Peak Prob: 0.769 | Score: 0.6028 (589.9s)
+Epoch [59/60] | Loss: 0.1524 | LR (enc/head): 1.01e-06/1.08e-06 | scale=0.954, bias=-0.009 | Time: 198.2s
+Epoch [60/60] | Loss: 0.1540 | LR (enc/head): 1.00e-06/1.00e-06 | scale=0.954, bias=-0.009 | Time: 198.6s
+  -> Val Pos-Scan Dice: 0.5571 | Global Dice: 0.7031 | Neg-Scan FP Voxels: 147.6 | Mean Peak Prob: 0.769 | Score: 0.6009 (590.2s)
+Total training time: 8.20 h | Best Score: 0.6068 | Best Val Pos-Scan Dice: 0.5687

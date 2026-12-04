@@ -1,0 +1,228 @@
+Train: 712 | Val: 88 | Test: 88
+V-Net initialized on cuda | Parameters: 45.72M
+Epoch [  1/150] | Loss: 0.8840 | LR: 0.000084 | Time: 194.5s
+Epoch [  2/150] | Loss: 0.7289 | LR: 0.000138 | Time: 108.0s
+  -> Val Pos-Scan Dice: 0.0398 | Global Dice: 0.0776 | Neg-Scan FP Voxels: 49.1 | Score: 0.0511 (255.0s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.0511, Pos-Scan Dice: 0.0398)
+Epoch [  3/150] | Loss: 0.6349 | LR: 0.000192 | Time: 135.6s
+Epoch [  4/150] | Loss: 0.5965 | LR: 0.000246 | Time: 109.3s
+  -> Val Pos-Scan Dice: 0.1395 | Global Dice: 0.1508 | Neg-Scan FP Voxels: 6272.2 | Score: 0.1429 (249.7s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.1429, Pos-Scan Dice: 0.1395)
+Epoch [  5/150] | Loss: 0.5164 | LR: 0.000300 | Time: 124.8s
+Epoch [  6/150] | Loss: 0.4904 | LR: 0.000300 | Time: 127.1s
+Epoch [  7/150] | Loss: 0.4549 | LR: 0.000300 | Time: 109.5s
+Epoch [  8/150] | Loss: 0.3856 | LR: 0.000300 | Time: 109.5s
+  -> Val Pos-Scan Dice: 0.1941 | Global Dice: 0.2214 | Neg-Scan FP Voxels: 4019.5 | Score: 0.2023 (249.8s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.2023, Pos-Scan Dice: 0.1941)
+Epoch [  9/150] | Loss: 0.4065 | LR: 0.000299 | Time: 99.5s
+Epoch [ 10/150] | Loss: 0.4027 | LR: 0.000299 | Time: 93.8s
+Epoch [ 11/150] | Loss: 0.3889 | LR: 0.000299 | Time: 91.3s
+Epoch [ 12/150] | Loss: 0.3818 | LR: 0.000298 | Time: 92.8s
+  -> Val Pos-Scan Dice: 0.2701 | Global Dice: 0.3862 | Neg-Scan FP Voxels: 880.5 | Score: 0.3049 (249.7s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.3049, Pos-Scan Dice: 0.2701)
+Epoch [ 13/150] | Loss: 0.3559 | LR: 0.000298 | Time: 93.5s
+Epoch [ 14/150] | Loss: 0.3474 | LR: 0.000297 | Time: 94.5s
+Epoch [ 15/150] | Loss: 0.3371 | LR: 0.000297 | Time: 93.9s
+Epoch [ 16/150] | Loss: 0.3501 | LR: 0.000296 | Time: 98.4s
+  -> Val Pos-Scan Dice: 0.3149 | Global Dice: 0.4637 | Neg-Scan FP Voxels: 519.8 | Score: 0.3595 (249.6s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.3595, Pos-Scan Dice: 0.3149)
+Epoch [ 17/150] | Loss: 0.3172 | LR: 0.000295 | Time: 101.1s
+Epoch [ 18/150] | Loss: 0.3297 | LR: 0.000294 | Time: 107.9s
+Epoch [ 19/150] | Loss: 0.3179 | LR: 0.000293 | Time: 102.7s
+Epoch [ 20/150] | Loss: 0.3142 | LR: 0.000292 | Time: 101.5s
+  -> Val Pos-Scan Dice: 0.2646 | Global Dice: 0.3142 | Neg-Scan FP Voxels: 2915.2 | Score: 0.2795 (249.4s)
+Epoch [ 21/150] | Loss: 0.3137 | LR: 0.000291 | Time: 95.1s
+Epoch [ 22/150] | Loss: 0.3099 | LR: 0.000290 | Time: 94.2s
+Epoch [ 23/150] | Loss: 0.3092 | LR: 0.000289 | Time: 94.4s
+Epoch [ 24/150] | Loss: 0.2868 | LR: 0.000288 | Time: 93.8s
+  -> Val Pos-Scan Dice: 0.3026 | Global Dice: 0.4876 | Neg-Scan FP Voxels: 426.2 | Score: 0.3581 (249.3s)
+Epoch [ 25/150] | Loss: 0.2932 | LR: 0.000286 | Time: 93.4s
+Epoch [ 26/150] | Loss: 0.2952 | LR: 0.000285 | Time: 97.3s
+Epoch [ 27/150] | Loss: 0.2916 | LR: 0.000283 | Time: 116.6s
+Epoch [ 28/150] | Loss: 0.2926 | LR: 0.000282 | Time: 116.5s
+  -> Val Pos-Scan Dice: 0.4028 | Global Dice: 0.5103 | Neg-Scan FP Voxels: 131.0 | Score: 0.4351 (249.4s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.4351, Pos-Scan Dice: 0.4028)
+Epoch [ 29/150] | Loss: 0.2781 | LR: 0.000280 | Time: 118.5s
+Epoch [ 30/150] | Loss: 0.2783 | LR: 0.000279 | Time: 111.6s
+Epoch [ 31/150] | Loss: 0.2711 | LR: 0.000277 | Time: 108.6s
+Epoch [ 32/150] | Loss: 0.2637 | LR: 0.000275 | Time: 110.5s
+  -> Val Pos-Scan Dice: 0.4120 | Global Dice: 0.5636 | Neg-Scan FP Voxels: 547.1 | Score: 0.4575 (249.5s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.4575, Pos-Scan Dice: 0.4120)
+Epoch [ 33/150] | Loss: 0.2742 | LR: 0.000273 | Time: 98.4s
+Epoch [ 34/150] | Loss: 0.2700 | LR: 0.000271 | Time: 97.3s
+Epoch [ 35/150] | Loss: 0.2529 | LR: 0.000270 | Time: 90.9s
+Epoch [ 36/150] | Loss: 0.2641 | LR: 0.000268 | Time: 93.3s
+  -> Val Pos-Scan Dice: 0.3791 | Global Dice: 0.5214 | Neg-Scan FP Voxels: 757.9 | Score: 0.4218 (249.3s)
+Epoch [ 37/150] | Loss: 0.2651 | LR: 0.000265 | Time: 93.6s
+Epoch [ 38/150] | Loss: 0.2673 | LR: 0.000263 | Time: 97.5s
+Epoch [ 39/150] | Loss: 0.2538 | LR: 0.000261 | Time: 95.8s
+Epoch [ 40/150] | Loss: 0.2669 | LR: 0.000259 | Time: 95.1s
+  -> Val Pos-Scan Dice: 0.3582 | Global Dice: 0.4650 | Neg-Scan FP Voxels: 1318.6 | Score: 0.3902 (249.6s)
+Epoch [ 41/150] | Loss: 0.2463 | LR: 0.000257 | Time: 93.1s
+Epoch [ 42/150] | Loss: 0.2555 | LR: 0.000254 | Time: 93.1s
+Epoch [ 43/150] | Loss: 0.2581 | LR: 0.000252 | Time: 94.4s
+Epoch [ 44/150] | Loss: 0.2494 | LR: 0.000250 | Time: 95.6s
+  -> Val Pos-Scan Dice: 0.3860 | Global Dice: 0.5626 | Neg-Scan FP Voxels: 560.0 | Score: 0.4390 (249.2s)
+Epoch [ 45/150] | Loss: 0.2466 | LR: 0.000247 | Time: 95.2s
+Epoch [ 46/150] | Loss: 0.2530 | LR: 0.000245 | Time: 95.2s
+Epoch [ 47/150] | Loss: 0.2387 | LR: 0.000242 | Time: 96.8s
+Epoch [ 48/150] | Loss: 0.2436 | LR: 0.000240 | Time: 94.8s
+  -> Val Pos-Scan Dice: 0.4470 | Global Dice: 0.5947 | Neg-Scan FP Voxels: 625.2 | Score: 0.4913 (249.4s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.4913, Pos-Scan Dice: 0.4470)
+Epoch [ 49/150] | Loss: 0.2402 | LR: 0.000237 | Time: 94.7s
+Epoch [ 50/150] | Loss: 0.2407 | LR: 0.000234 | Time: 94.0s
+Epoch [ 51/150] | Loss: 0.2380 | LR: 0.000232 | Time: 96.1s
+Epoch [ 52/150] | Loss: 0.2407 | LR: 0.000229 | Time: 94.3s
+  -> Val Pos-Scan Dice: 0.4640 | Global Dice: 0.6438 | Neg-Scan FP Voxels: 192.7 | Score: 0.5179 (249.3s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.5179, Pos-Scan Dice: 0.4640)
+Epoch [ 53/150] | Loss: 0.2327 | LR: 0.000226 | Time: 93.7s
+Epoch [ 54/150] | Loss: 0.2245 | LR: 0.000223 | Time: 95.1s
+Epoch [ 55/150] | Loss: 0.2382 | LR: 0.000221 | Time: 94.8s
+Epoch [ 56/150] | Loss: 0.2158 | LR: 0.000218 | Time: 93.3s
+  -> Val Pos-Scan Dice: 0.4834 | Global Dice: 0.6626 | Neg-Scan FP Voxels: 195.2 | Score: 0.5372 (249.3s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.5372, Pos-Scan Dice: 0.4834)
+Epoch [ 57/150] | Loss: 0.2486 | LR: 0.000215 | Time: 97.1s
+Epoch [ 58/150] | Loss: 0.2359 | LR: 0.000212 | Time: 95.6s
+Epoch [ 59/150] | Loss: 0.2456 | LR: 0.000209 | Time: 97.2s
+Epoch [ 60/150] | Loss: 0.2339 | LR: 0.000206 | Time: 94.2s
+  -> Val Pos-Scan Dice: 0.4457 | Global Dice: 0.6115 | Neg-Scan FP Voxels: 514.9 | Score: 0.4954 (249.3s)
+Epoch [ 61/150] | Loss: 0.2256 | LR: 0.000203 | Time: 94.4s
+Epoch [ 62/150] | Loss: 0.2354 | LR: 0.000200 | Time: 94.3s
+  -> Val Pos-Scan Dice: 0.4623 | Global Dice: 0.6166 | Neg-Scan FP Voxels: 483.8 | Score: 0.5086 (249.5s)
+Epoch [ 63/150] | Loss: 0.2374 | LR: 0.000197 | Time: 96.7s
+Epoch [ 64/150] | Loss: 0.2295 | LR: 0.000194 | Time: 94.5s
+  -> Val Pos-Scan Dice: 0.4457 | Global Dice: 0.6502 | Neg-Scan FP Voxels: 335.3 | Score: 0.5070 (249.6s)
+Epoch [ 65/150] | Loss: 0.2244 | LR: 0.000190 | Time: 95.3s
+Epoch [ 66/150] | Loss: 0.2239 | LR: 0.000187 | Time: 96.0s
+  -> Val Pos-Scan Dice: 0.5000 | Global Dice: 0.6343 | Neg-Scan FP Voxels: 471.2 | Score: 0.5403 (249.6s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.5403, Pos-Scan Dice: 0.5000)
+Epoch [ 67/150] | Loss: 0.2261 | LR: 0.000184 | Time: 100.4s
+Epoch [ 68/150] | Loss: 0.2213 | LR: 0.000181 | Time: 113.1s
+  -> Val Pos-Scan Dice: 0.4667 | Global Dice: 0.6108 | Neg-Scan FP Voxels: 374.9 | Score: 0.5099 (249.4s)
+Epoch [ 69/150] | Loss: 0.2155 | LR: 0.000178 | Time: 94.9s
+Epoch [ 70/150] | Loss: 0.2212 | LR: 0.000175 | Time: 92.7s
+  -> Val Pos-Scan Dice: 0.4697 | Global Dice: 0.6402 | Neg-Scan FP Voxels: 277.1 | Score: 0.5208 (249.2s)
+Epoch [ 71/150] | Loss: 0.2140 | LR: 0.000171 | Time: 93.8s
+Epoch [ 72/150] | Loss: 0.2204 | LR: 0.000168 | Time: 95.2s
+  -> Val Pos-Scan Dice: 0.4417 | Global Dice: 0.6251 | Neg-Scan FP Voxels: 475.6 | Score: 0.4967 (249.2s)
+Epoch [ 73/150] | Loss: 0.2289 | LR: 0.000165 | Time: 94.1s
+Epoch [ 74/150] | Loss: 0.2148 | LR: 0.000162 | Time: 91.9s
+  -> Val Pos-Scan Dice: 0.5007 | Global Dice: 0.6875 | Neg-Scan FP Voxels: 312.5 | Score: 0.5567 (249.3s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.5567, Pos-Scan Dice: 0.5007)
+Epoch [ 75/150] | Loss: 0.2337 | LR: 0.000159 | Time: 93.0s
+Epoch [ 76/150] | Loss: 0.2268 | LR: 0.000155 | Time: 93.2s
+  -> Val Pos-Scan Dice: 0.4773 | Global Dice: 0.6247 | Neg-Scan FP Voxels: 309.9 | Score: 0.5215 (249.3s)
+Epoch [ 77/150] | Loss: 0.2025 | LR: 0.000152 | Time: 97.3s
+Epoch [ 78/150] | Loss: 0.2183 | LR: 0.000149 | Time: 93.6s
+  -> Val Pos-Scan Dice: 0.4538 | Global Dice: 0.6066 | Neg-Scan FP Voxels: 525.6 | Score: 0.4996 (249.1s)
+Epoch [ 79/150] | Loss: 0.2176 | LR: 0.000146 | Time: 95.3s
+Epoch [ 80/150] | Loss: 0.2196 | LR: 0.000142 | Time: 94.6s
+  -> Val Pos-Scan Dice: 0.4598 | Global Dice: 0.6794 | Neg-Scan FP Voxels: 35.5 | Score: 0.5257 (249.2s)
+Epoch [ 81/150] | Loss: 0.2000 | LR: 0.000139 | Time: 92.8s
+Epoch [ 82/150] | Loss: 0.2092 | LR: 0.000136 | Time: 95.6s
+  -> Val Pos-Scan Dice: 0.5246 | Global Dice: 0.6908 | Neg-Scan FP Voxels: 67.1 | Score: 0.5745 (249.3s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.5745, Pos-Scan Dice: 0.5246)
+Epoch [ 83/150] | Loss: 0.2202 | LR: 0.000133 | Time: 93.2s
+Epoch [ 84/150] | Loss: 0.2035 | LR: 0.000130 | Time: 92.5s
+  -> Val Pos-Scan Dice: 0.4799 | Global Dice: 0.6393 | Neg-Scan FP Voxels: 100.8 | Score: 0.5278 (249.2s)
+Epoch [ 85/150] | Loss: 0.2071 | LR: 0.000126 | Time: 93.5s
+Epoch [ 86/150] | Loss: 0.2091 | LR: 0.000123 | Time: 94.7s
+  -> Val Pos-Scan Dice: 0.4945 | Global Dice: 0.6656 | Neg-Scan FP Voxels: 447.1 | Score: 0.5458 (249.4s)
+Epoch [ 87/150] | Loss: 0.2132 | LR: 0.000120 | Time: 92.7s
+Epoch [ 88/150] | Loss: 0.2135 | LR: 0.000117 | Time: 93.7s
+  -> Val Pos-Scan Dice: 0.5207 | Global Dice: 0.6822 | Neg-Scan FP Voxels: 333.8 | Score: 0.5692 (249.3s)
+Epoch [ 89/150] | Loss: 0.1953 | LR: 0.000114 | Time: 97.6s
+Epoch [ 90/150] | Loss: 0.2106 | LR: 0.000111 | Time: 98.4s
+  -> Val Pos-Scan Dice: 0.4893 | Global Dice: 0.6208 | Neg-Scan FP Voxels: 394.4 | Score: 0.5287 (249.5s)
+Epoch [ 91/150] | Loss: 0.2057 | LR: 0.000107 | Time: 94.3s
+Epoch [ 92/150] | Loss: 0.1857 | LR: 0.000104 | Time: 91.8s
+  -> Val Pos-Scan Dice: 0.4908 | Global Dice: 0.6425 | Neg-Scan FP Voxels: 411.4 | Score: 0.5363 (249.3s)
+Epoch [ 93/150] | Loss: 0.2066 | LR: 0.000101 | Time: 91.8s
+Epoch [ 94/150] | Loss: 0.2041 | LR: 0.000098 | Time: 93.4s
+  -> Val Pos-Scan Dice: 0.4910 | Global Dice: 0.6428 | Neg-Scan FP Voxels: 254.9 | Score: 0.5365 (249.2s)
+Epoch [ 95/150] | Loss: 0.2024 | LR: 0.000095 | Time: 92.8s
+Epoch [ 96/150] | Loss: 0.2043 | LR: 0.000092 | Time: 93.1s
+  -> Val Pos-Scan Dice: 0.5174 | Global Dice: 0.6299 | Neg-Scan FP Voxels: 595.2 | Score: 0.5511 (249.5s)
+Epoch [ 97/150] | Loss: 0.2028 | LR: 0.000089 | Time: 93.8s
+Epoch [ 98/150] | Loss: 0.1957 | LR: 0.000086 | Time: 92.7s
+  -> Val Pos-Scan Dice: 0.5177 | Global Dice: 0.6604 | Neg-Scan FP Voxels: 414.6 | Score: 0.5605 (249.4s)
+Epoch [ 99/150] | Loss: 0.2012 | LR: 0.000083 | Time: 95.3s
+Epoch [100/150] | Loss: 0.2059 | LR: 0.000080 | Time: 94.1s
+  -> Val Pos-Scan Dice: 0.5282 | Global Dice: 0.6538 | Neg-Scan FP Voxels: 499.6 | Score: 0.5659 (249.6s)
+Epoch [101/150] | Loss: 0.2078 | LR: 0.000078 | Time: 92.5s
+Epoch [102/150] | Loss: 0.1980 | LR: 0.000075 | Time: 94.5s
+  -> Val Pos-Scan Dice: 0.5304 | Global Dice: 0.6593 | Neg-Scan FP Voxels: 558.2 | Score: 0.5691 (249.5s)
+Epoch [103/150] | Loss: 0.1947 | LR: 0.000072 | Time: 92.1s
+Epoch [104/150] | Loss: 0.2028 | LR: 0.000069 | Time: 94.6s
+  -> Val Pos-Scan Dice: 0.5174 | Global Dice: 0.6462 | Neg-Scan FP Voxels: 569.5 | Score: 0.5560 (249.6s)
+Epoch [105/150] | Loss: 0.1901 | LR: 0.000067 | Time: 91.1s
+Epoch [106/150] | Loss: 0.1795 | LR: 0.000064 | Time: 91.5s
+  -> Val Pos-Scan Dice: 0.4881 | Global Dice: 0.6493 | Neg-Scan FP Voxels: 491.2 | Score: 0.5365 (249.3s)
+Epoch [107/150] | Loss: 0.1994 | LR: 0.000061 | Time: 94.5s
+Epoch [108/150] | Loss: 0.1914 | LR: 0.000059 | Time: 98.1s
+  -> Val Pos-Scan Dice: 0.4962 | Global Dice: 0.6673 | Neg-Scan FP Voxels: 383.9 | Score: 0.5475 (249.4s)
+Epoch [109/150] | Loss: 0.1981 | LR: 0.000056 | Time: 93.1s
+Epoch [110/150] | Loss: 0.1928 | LR: 0.000054 | Time: 92.2s
+  -> Val Pos-Scan Dice: 0.5132 | Global Dice: 0.6840 | Neg-Scan FP Voxels: 456.1 | Score: 0.5644 (249.5s)
+Epoch [111/150] | Loss: 0.1877 | LR: 0.000051 | Time: 92.2s
+Epoch [112/150] | Loss: 0.1860 | LR: 0.000049 | Time: 96.7s
+  -> Val Pos-Scan Dice: 0.5379 | Global Dice: 0.7036 | Neg-Scan FP Voxels: 446.0 | Score: 0.5876 (249.6s)
+  [*] Saved new best V-Net to /tia/lab-share/u5619062/LUNA16/luna16/models/vnet_best.pth (Score: 0.5876, Pos-Scan Dice: 0.5379)
+Epoch [113/150] | Loss: 0.1965 | LR: 0.000047 | Time: 96.1s
+Epoch [114/150] | Loss: 0.1856 | LR: 0.000044 | Time: 93.2s
+  -> Val Pos-Scan Dice: 0.5327 | Global Dice: 0.6873 | Neg-Scan FP Voxels: 315.9 | Score: 0.5791 (249.3s)
+Epoch [115/150] | Loss: 0.1927 | LR: 0.000042 | Time: 93.5s
+Epoch [116/150] | Loss: 0.1932 | LR: 0.000040 | Time: 93.0s
+  -> Val Pos-Scan Dice: 0.5098 | Global Dice: 0.6739 | Neg-Scan FP Voxels: 375.7 | Score: 0.5590 (249.4s)
+Epoch [117/150] | Loss: 0.1896 | LR: 0.000038 | Time: 95.4s
+Epoch [118/150] | Loss: 0.1929 | LR: 0.000036 | Time: 100.8s
+  -> Val Pos-Scan Dice: 0.5217 | Global Dice: 0.6784 | Neg-Scan FP Voxels: 384.0 | Score: 0.5687 (249.4s)
+Epoch [119/150] | Loss: 0.1790 | LR: 0.000033 | Time: 103.1s
+Epoch [120/150] | Loss: 0.1806 | LR: 0.000031 | Time: 106.9s
+  -> Val Pos-Scan Dice: 0.5258 | Global Dice: 0.6778 | Neg-Scan FP Voxels: 342.6 | Score: 0.5714 (249.0s)
+Epoch [121/150] | Loss: 0.1811 | LR: 0.000030 | Time: 101.8s
+Epoch [122/150] | Loss: 0.1811 | LR: 0.000028 | Time: 103.8s
+  -> Val Pos-Scan Dice: 0.5285 | Global Dice: 0.6818 | Neg-Scan FP Voxels: 371.7 | Score: 0.5745 (249.5s)
+Epoch [123/150] | Loss: 0.1892 | LR: 0.000026 | Time: 101.5s
+Epoch [124/150] | Loss: 0.1915 | LR: 0.000024 | Time: 101.8s
+  -> Val Pos-Scan Dice: 0.5261 | Global Dice: 0.6782 | Neg-Scan FP Voxels: 400.9 | Score: 0.5717 (249.6s)
+Epoch [125/150] | Loss: 0.1756 | LR: 0.000022 | Time: 103.7s
+Epoch [126/150] | Loss: 0.1942 | LR: 0.000021 | Time: 98.2s
+  -> Val Pos-Scan Dice: 0.5331 | Global Dice: 0.6828 | Neg-Scan FP Voxels: 347.3 | Score: 0.5780 (249.6s)
+Epoch [127/150] | Loss: 0.1744 | LR: 0.000019 | Time: 95.6s
+Epoch [128/150] | Loss: 0.1850 | LR: 0.000018 | Time: 95.3s
+  -> Val Pos-Scan Dice: 0.5379 | Global Dice: 0.6865 | Neg-Scan FP Voxels: 367.2 | Score: 0.5825 (249.5s)
+Epoch [129/150] | Loss: 0.1812 | LR: 0.000016 | Time: 92.4s
+Epoch [130/150] | Loss: 0.1819 | LR: 0.000015 | Time: 92.8s
+  -> Val Pos-Scan Dice: 0.5376 | Global Dice: 0.6830 | Neg-Scan FP Voxels: 377.0 | Score: 0.5812 (249.4s)
+Epoch [131/150] | Loss: 0.1759 | LR: 0.000013 | Time: 113.8s
+Epoch [132/150] | Loss: 0.1838 | LR: 0.000012 | Time: 114.8s
+  -> Val Pos-Scan Dice: 0.5266 | Global Dice: 0.6860 | Neg-Scan FP Voxels: 354.6 | Score: 0.5744 (249.2s)
+Epoch [133/150] | Loss: 0.1809 | LR: 0.000011 | Time: 115.0s
+Epoch [134/150] | Loss: 0.1704 | LR: 0.000010 | Time: 114.6s
+  -> Val Pos-Scan Dice: 0.5319 | Global Dice: 0.6820 | Neg-Scan FP Voxels: 327.7 | Score: 0.5769 (249.3s)
+Epoch [135/150] | Loss: 0.1785 | LR: 0.000009 | Time: 114.2s
+Epoch [136/150] | Loss: 0.1831 | LR: 0.000008 | Time: 99.4s
+  -> Val Pos-Scan Dice: 0.5447 | Global Dice: 0.6865 | Neg-Scan FP Voxels: 390.9 | Score: 0.5872 (249.3s)
+Epoch [137/150] | Loss: 0.1760 | LR: 0.000007 | Time: 96.7s
+Epoch [138/150] | Loss: 0.1767 | LR: 0.000006 | Time: 93.3s
+  -> Val Pos-Scan Dice: 0.5366 | Global Dice: 0.6846 | Neg-Scan FP Voxels: 385.8 | Score: 0.5810 (249.7s)
+Epoch [139/150] | Loss: 0.1813 | LR: 0.000005 | Time: 96.6s
+Epoch [140/150] | Loss: 0.1785 | LR: 0.000004 | Time: 96.1s
+  -> Val Pos-Scan Dice: 0.5369 | Global Dice: 0.6872 | Neg-Scan FP Voxels: 385.2 | Score: 0.5820 (249.5s)
+Epoch [141/150] | Loss: 0.1894 | LR: 0.000004 | Time: 94.5s
+Epoch [142/150] | Loss: 0.1788 | LR: 0.000003 | Time: 94.8s
+  -> Val Pos-Scan Dice: 0.5338 | Global Dice: 0.6863 | Neg-Scan FP Voxels: 384.9 | Score: 0.5795 (249.4s)
+Epoch [143/150] | Loss: 0.1810 | LR: 0.000003 | Time: 94.2s
+Epoch [144/150] | Loss: 0.1839 | LR: 0.000002 | Time: 96.4s
+  -> Val Pos-Scan Dice: 0.5355 | Global Dice: 0.6873 | Neg-Scan FP Voxels: 390.5 | Score: 0.5810 (249.4s)
+Epoch [145/150] | Loss: 0.1779 | LR: 0.000002 | Time: 93.3s
+Epoch [146/150] | Loss: 0.1820 | LR: 0.000002 | Time: 93.7s
+  -> Val Pos-Scan Dice: 0.5347 | Global Dice: 0.6863 | Neg-Scan FP Voxels: 388.2 | Score: 0.5801 (249.2s)
+Epoch [147/150] | Loss: 0.1885 | LR: 0.000001 | Time: 93.9s
+Epoch [148/150] | Loss: 0.1785 | LR: 0.000001 | Time: 97.5s
+  -> Val Pos-Scan Dice: 0.5333 | Global Dice: 0.6854 | Neg-Scan FP Voxels: 396.5 | Score: 0.5790 (249.3s)
+Epoch [149/150] | Loss: 0.1936 | LR: 0.000001 | Time: 93.8s
+Epoch [150/150] | Loss: 0.1761 | LR: 0.000001 | Time: 93.1s
+  -> Val Pos-Scan Dice: 0.5341 | Global Dice: 0.6864 | Neg-Scan FP Voxels: 394.5 | Score: 0.5798 (249.4s)
+Training complete in 8.34 h | Best Score: 0.5876 | Best Val Pos-Scan Dice: 0.5379

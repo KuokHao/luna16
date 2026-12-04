@@ -15,6 +15,8 @@ Usage:
     python evaluation.py --model vista3d
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import time

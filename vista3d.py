@@ -43,6 +43,8 @@ Usage:
     python vista3d.py zeroshot     # Evaluate pretrained VISTA3D before training
 """
 
+from __future__ import annotations
+
 import argparse
 import csv
 import time
