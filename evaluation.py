@@ -146,8 +146,18 @@ def extract_gt_nodules(label_np: np.ndarray) -> list[dict]:
         nodules.append({
             "centroid": centroid,
             "radius": max(radius_mm, 1.5),
+            "volume_mm3": volume_mm3,
         })
 
+    # Sort deterministically by (S, A, R) coordinates so `nodule_id` is 100%
+    # identical across all evaluated models when merging `nodule_hits.csv`.
+    nodules.sort(
+        key=lambda n: (
+            round(float(n["centroid"][2]), 2),
+            round(float(n["centroid"][1]), 2),
+            round(float(n["centroid"][0]), 2),
+        )
+    )
     return nodules
 
 
@@ -186,7 +196,8 @@ def extract_pred_candidates(
             continue
 
         component = labeled[slc] == idx
-        if int(component.sum()) < min_voxels:
+        voxel_count = int(component.sum())
+        if voxel_count < min_voxels:
             continue
 
         # Probability-weighted centroid inside the bounding box, shifted to global coords.
@@ -201,6 +212,7 @@ def extract_pred_candidates(
             "centroid": centroid,
             "score": logit_score,       # Used to rank candidates on the FROC curve
             "prob_score": prob_score,   # Used for probability-threshold metrics (e.g. 0.5)
+            "volume_mm3": voxel_count,  # Candidate blob size in 1 mm^3 voxels
         })
 
     return candidates
@@ -209,6 +221,55 @@ def extract_pred_candidates(
 # -----------------------------------------------------------------------------
 # Detection Matching & Metrics (FROC / CPM / Fixed-Threshold)
 # -----------------------------------------------------------------------------
+
+def match_candidates_detailed(
+    candidates: list[dict],
+    gt_nodules: list[dict],
+) -> tuple[list[tuple[float, float, int]], list[dict | None], list[dict]]:
+    """
+    Greedy 1-to-1 matching that returns both aggregate tuples AND per-nodule /
+    per-false-positive spatial records for qualitative visualization.
+
+    Returns:
+        - `scored_preds`: List of `(logit_score, prob_score, is_tp)` tuples.
+        - `gt_matches`: List aligned with `gt_nodules` (`dict` if hit, `None` if missed).
+        - `fp_candidates`: List of unmatched candidate dicts (false positives).
+    """
+    candidates = sorted(candidates, key=lambda c: c["score"], reverse=True)
+    matched_gt: set[int] = set()
+    scored_preds: list[tuple[float, float, int]] = []
+    gt_matches: list[dict | None] = [None] * len(gt_nodules)
+    fp_candidates: list[dict] = []
+
+    for cand in candidates:
+        best_gt_idx = None
+        best_dist = float("inf")
+
+        for gt_idx, gt in enumerate(gt_nodules):
+            if gt_idx in matched_gt:
+                continue
+            dist = float(np.linalg.norm(cand["centroid"] - gt["centroid"]))
+            if dist <= gt["radius"] and dist < best_dist:
+                best_dist = dist
+                best_gt_idx = gt_idx
+
+        hit = best_gt_idx is not None
+        if best_gt_idx is not None:
+            matched_gt.add(best_gt_idx)
+            gt_matches[best_gt_idx] = {
+                "centroid": cand["centroid"],
+                "score": cand["score"],
+                "prob_score": cand["prob_score"],
+                "dist_mm": best_dist,
+                "volume_mm3": cand.get("volume_mm3", 0),
+            }
+        else:
+            fp_candidates.append(cand)
+
+        scored_preds.append((cand["score"], cand["prob_score"], 1 if hit else 0))
+
+    return scored_preds, gt_matches, fp_candidates
+
 
 def match_candidates(
     candidates: list[dict],
@@ -230,28 +291,7 @@ def match_candidates(
     Returns:
         List of (logit_score, prob_score, is_tp) tuples where is_tp is 1 or 0.
     """
-    candidates = sorted(candidates, key=lambda c: c["score"], reverse=True)
-    matched_gt: set[int] = set()
-    scored_preds: list[tuple[float, float, int]] = []
-
-    for cand in candidates:
-        best_gt_idx = None
-        best_dist = float("inf")
-
-        for gt_idx, gt in enumerate(gt_nodules):
-            if gt_idx in matched_gt:
-                continue
-            dist = float(np.linalg.norm(cand["centroid"] - gt["centroid"]))
-            if dist <= gt["radius"] and dist < best_dist:
-                best_dist = dist
-                best_gt_idx = gt_idx
-
-        hit = best_gt_idx is not None
-        if best_gt_idx is not None:
-            matched_gt.add(best_gt_idx)
-
-        scored_preds.append((cand["score"], cand["prob_score"], 1 if hit else 0))
-
+    scored_preds, _, _ = match_candidates_detailed(candidates, gt_nodules)
     return scored_preds
 
 
@@ -395,6 +435,8 @@ def evaluate_model(
     all_scored_preds_05: list[tuple[float, float, int]] = []  # min_prob=0.5 -> snapshot@0.5
     total_gt_nodules = 0
     per_scan_rows: list[dict] = []
+    nodule_hit_rows: list[dict] = []
+    false_positive_rows: list[dict] = []
     inference_times: list[float] = []
 
     use_amp = device.type == "cuda"
@@ -480,10 +522,63 @@ def evaluate_model(
             candidates_05 = extract_pred_candidates(
                 logit_np, prob_np, min_prob=SNAPSHOT_THRESHOLD
             )
-            scored_05 = match_candidates(candidates_05, gt_nodules)
+            scored_05, gt_matches_05, fp_cands_05 = match_candidates_detailed(
+                candidates_05, gt_nodules
+            )
             scan_lesion_metrics = compute_lesion_metrics_at_threshold(
                 scored_05, len(gt_nodules), num_scans=1, threshold=SNAPSHOT_THRESHOLD
             )
+
+            # Record per-nodule hit/miss details for qualitative case selection.
+            for nod_idx, (gt, match_info) in enumerate(zip(gt_nodules, gt_matches_05)):
+                c_r, c_a, c_s = (float(gt["centroid"][0]), float(gt["centroid"][1]), float(gt["centroid"][2]))
+                r_mm = float(gt["radius"])
+
+                # Also inspect peak voxel probability inside the GT sphere bounding box
+                # so we can distinguish "near-miss (p=0.45)" from "total miss (p=0.01)".
+                r_int = int(np.ceil(r_mm))
+                r0, r1 = max(0, int(round(c_r)) - r_int), min(prob_np.shape[0], int(round(c_r)) + r_int + 1)
+                a0, a1 = max(0, int(round(c_a)) - r_int), min(prob_np.shape[1], int(round(c_a)) + r_int + 1)
+                s0, s1 = max(0, int(round(c_s)) - r_int), min(prob_np.shape[2], int(round(c_s)) + r_int + 1)
+                gt_sub = label_np[r0:r1, a0:a1, s0:s1] > 0
+                max_prob_in_gt = (
+                    float(prob_np[r0:r1, a0:a1, s0:s1][gt_sub].max())
+                    if gt_sub.any()
+                    else 0.0
+                )
+
+                nodule_hit_rows.append({
+                    "uid": uid,
+                    "nodule_id": nod_idx,
+                    "coord_r": round(c_r, 2),
+                    "coord_a": round(c_a, 2),
+                    "coord_s": round(c_s, 2),
+                    "radius_mm": round(r_mm, 3),
+                    "diameter_mm": round(2.0 * r_mm, 3),
+                    "volume_mm3": int(gt.get("volume_mm3", 0)),
+                    "hit_at_05": 1 if match_info is not None else 0,
+                    "matched_prob_score": round(float(match_info["prob_score"]), 5) if match_info else np.nan,
+                    "matched_logit_score": round(float(match_info["score"]), 5) if match_info else np.nan,
+                    "matched_dist_mm": round(float(match_info["dist_mm"]), 3) if match_info else np.nan,
+                    "pred_coord_r": round(float(match_info["centroid"][0]), 2) if match_info else np.nan,
+                    "pred_coord_a": round(float(match_info["centroid"][1]), 2) if match_info else np.nan,
+                    "pred_coord_s": round(float(match_info["centroid"][2]), 2) if match_info else np.nan,
+                    "max_voxel_prob_in_gt": round(max_prob_in_gt, 5),
+                })
+
+            # Record false-positive blobs at >= 0.5 for error-analysis visualization.
+            for fp_idx, fp_cand in enumerate(fp_cands_05):
+                false_positive_rows.append({
+                    "uid": uid,
+                    "fp_id": fp_idx,
+                    "scan_has_nodule": has_nodule,
+                    "pred_coord_r": round(float(fp_cand["centroid"][0]), 2),
+                    "pred_coord_a": round(float(fp_cand["centroid"][1]), 2),
+                    "pred_coord_s": round(float(fp_cand["centroid"][2]), 2),
+                    "prob_score": round(float(fp_cand["prob_score"]), 5),
+                    "logit_score": round(float(fp_cand["score"]), 5),
+                    "volume_mm3": int(fp_cand.get("volume_mm3", 0)),
+                })
 
             total_gt_nodules += len(gt_nodules)
             all_scored_preds.extend(scored_froc)
@@ -520,6 +615,25 @@ def evaluate_model(
     # --- 4. Save CSVs, FROC plot, and summary JSON ---
     df_scans = pd.DataFrame(per_scan_rows)
     df_scans.to_csv(out_dir / "per_scan_metrics.csv", index=False)
+
+    nodule_cols = [
+        "uid", "nodule_id", "coord_r", "coord_a", "coord_s",
+        "radius_mm", "diameter_mm", "volume_mm3", "hit_at_05",
+        "matched_prob_score", "matched_logit_score", "matched_dist_mm",
+        "pred_coord_r", "pred_coord_a", "pred_coord_s", "max_voxel_prob_in_gt",
+    ]
+    df_nodules = pd.DataFrame(nodule_hit_rows, columns=nodule_cols)
+    df_nodules.to_csv(out_dir / "nodule_hits.csv", index=False)
+
+    fp_cols = [
+        "uid", "fp_id", "scan_has_nodule",
+        "pred_coord_r", "pred_coord_a", "pred_coord_s",
+        "prob_score", "logit_score", "volume_mm3",
+    ]
+    df_fps = pd.DataFrame(false_positive_rows, columns=fp_cols)
+    if not df_fps.empty:
+        df_fps = df_fps.sort_values("logit_score", ascending=False).reset_index(drop=True)
+    df_fps.to_csv(out_dir / "false_positives.csv", index=False)
 
     df_froc = pd.DataFrame({"fps_per_scan": fps_curve, "sensitivity": sens_curve})
     df_froc.to_csv(out_dir / "froc_curve.csv", index=False)
