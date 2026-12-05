@@ -1,0 +1,166 @@
+[
+  {
+    "case_id": "all_hit",
+    "case_type": "gt_nodule",
+    "title": "All 4 Hit (24.2 mm)",
+    "rationale": "Clear solid nodule detected by every model; compares mask boundary quality.",
+    "uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.153985109349433321657655488650",
+    "nodule_id": 0,
+    "center_ras": [
+      243.22,
+      179.49,
+      320.0
+    ],
+    "radius_mm": 12.099,
+    "diameter_mm": 24.197,
+    "volume_mm3": 7418,
+    "hits": {
+      "vnet": 1,
+      "mednext": 1,
+      "swinunetr": 1,
+      "vista3d": 1
+    },
+    "peak_probs_in_gt": {
+      "vnet": 0.9998,
+      "mednext": 1.0,
+      "swinunetr": 1.0,
+      "vista3d": 1.0
+    }
+  },
+  {
+    "case_id": "all_miss",
+    "case_type": "gt_nodule",
+    "title": "All 4 Miss (3.0 mm)",
+    "rationale": "Subtle/small nodule missed by all 4 models at threshold 0.5.",
+    "uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.229860476925100292554329427970",
+    "nodule_id": 2,
+    "center_ras": [
+      277.0,
+      240.0,
+      150.0
+    ],
+    "radius_mm": 1.5,
+    "diameter_mm": 3.0,
+    "volume_mm3": 9,
+    "hits": {
+      "vnet": 0,
+      "mednext": 0,
+      "swinunetr": 0,
+      "vista3d": 0
+    },
+    "peak_probs_in_gt": {
+      "vnet": 0.0053,
+      "mednext": 0.0319,
+      "swinunetr": 0.1907,
+      "vista3d": 0.0571
+    }
+  },
+  {
+    "case_id": "top_models_only",
+    "case_type": "gt_nodule",
+    "title": "MedNeXt/VISTA Hit (6.7 mm)",
+    "rationale": "Small nodule recovered by stronger architectures while missed by baseline CNN.",
+    "uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.195557219224169985110295082004",
+    "nodule_id": 8,
+    "center_ras": [
+      78.7,
+      173.7,
+      243.51
+    ],
+    "radius_mm": 3.339,
+    "diameter_mm": 6.679,
+    "volume_mm3": 156,
+    "hits": {
+      "vnet": 0,
+      "mednext": 1,
+      "swinunetr": 0,
+      "vista3d": 1
+    },
+    "peak_probs_in_gt": {
+      "vnet": 0.177,
+      "mednext": 0.9988,
+      "swinunetr": 0.401,
+      "vista3d": 0.6594
+    }
+  },
+  {
+    "case_id": "mednext_vs_vista",
+    "case_type": "gt_nodule",
+    "title": "VISTA3D Advantage (6.7 mm)",
+    "rationale": "Direct disagreement between from-scratch MedNeXt-B and pretrained VISTA3D.",
+    "uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.300270516469599170290456821227",
+    "nodule_id": 0,
+    "center_ras": [
+      227.19,
+      129.85,
+      37.01
+    ],
+    "radius_mm": 3.354,
+    "diameter_mm": 6.707,
+    "volume_mm3": 158,
+    "hits": {
+      "vnet": 0,
+      "mednext": 0,
+      "swinunetr": 0,
+      "vista3d": 1
+    },
+    "peak_probs_in_gt": {
+      "vnet": 0.1313,
+      "mednext": 0.1434,
+      "swinunetr": 0.0289,
+      "vista3d": 0.6135
+    }
+  },
+  {
+    "case_id": "baseline_hit",
+    "case_type": "gt_nodule",
+    "title": "V-Net/Swin Hit (3.4 mm)",
+    "rationale": "Shows model disagreement where higher-recall baseline detects a missed nodule.",
+    "uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.300270516469599170290456821227",
+    "nodule_id": 1,
+    "center_ras": [
+      178.85,
+      167.85,
+      140.0
+    ],
+    "radius_mm": 1.684,
+    "diameter_mm": 3.368,
+    "volume_mm3": 20,
+    "hits": {
+      "vnet": 0,
+      "mednext": 0,
+      "swinunetr": 1,
+      "vista3d": 0
+    },
+    "peak_probs_in_gt": {
+      "vnet": 0.1618,
+      "mednext": 0.5357,
+      "swinunetr": 0.871,
+      "vista3d": 0.1953
+    }
+  },
+  {
+    "case_id": "fp_mimic",
+    "case_type": "false_positive",
+    "title": "False Positive Mimic (~5.9 mm)",
+    "rationale": "Anatomical vessel/pleural mimic flagged at >=0.5 by: MedNeXt-B, SwinUNETR, VISTA3D, V-Net",
+    "uid": "1.3.6.1.4.1.14519.5.2.1.6279.6001.139577698050713461261415990027",
+    "nodule_id": -1,
+    "center_ras": [
+      261.25,
+      65.96,
+      238.79
+    ],
+    "radius_mm": 2.945,
+    "diameter_mm": 5.89,
+    "volume_mm3": 107,
+    "hits": {
+      "vnet": 1,
+      "mednext": 1,
+      "swinunetr": 1,
+      "vista3d": 1
+    },
+    "source_model": "vista3d",
+    "prob_score": 1.0
+  }
+]

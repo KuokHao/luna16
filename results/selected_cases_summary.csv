@@ -1,0 +1,7 @@
+case_id,case_type,title,uid,diameter_mm,coord_r,coord_a,coord_s,vnet,mednext,swinunetr,vista3d,rationale
+all_hit,gt_nodule,All 4 Hit (24.2 mm),1.3.6.1.4.1.14519.5.2.1.6279.6001.153985109349433321657655488650,24.2,243.2,179.5,320.0,HIT,HIT,HIT,HIT,Clear solid nodule detected by every model; compares mask boundary quality.
+all_miss,gt_nodule,All 4 Miss (3.0 mm),1.3.6.1.4.1.14519.5.2.1.6279.6001.229860476925100292554329427970,3.0,277.0,240.0,150.0,MISS,MISS,MISS,MISS,Subtle/small nodule missed by all 4 models at threshold 0.5.
+top_models_only,gt_nodule,MedNeXt/VISTA Hit (6.7 mm),1.3.6.1.4.1.14519.5.2.1.6279.6001.195557219224169985110295082004,6.68,78.7,173.7,243.5,MISS,HIT,MISS,HIT,Small nodule recovered by stronger architectures while missed by baseline CNN.
+mednext_vs_vista,gt_nodule,VISTA3D Advantage (6.7 mm),1.3.6.1.4.1.14519.5.2.1.6279.6001.300270516469599170290456821227,6.71,227.2,129.8,37.0,MISS,MISS,MISS,HIT,Direct disagreement between from-scratch MedNeXt-B and pretrained VISTA3D.
+baseline_hit,gt_nodule,V-Net/Swin Hit (3.4 mm),1.3.6.1.4.1.14519.5.2.1.6279.6001.300270516469599170290456821227,3.37,178.8,167.8,140.0,MISS,MISS,HIT,MISS,Shows model disagreement where higher-recall baseline detects a missed nodule.
+fp_mimic,false_positive,False Positive Mimic (~5.9 mm),1.3.6.1.4.1.14519.5.2.1.6279.6001.139577698050713461261415990027,5.89,261.2,66.0,238.8,FP,FP,FP,FP,"Anatomical vessel/pleural mimic flagged at >=0.5 by: MedNeXt-B, SwinUNETR, VISTA3D, V-Net"

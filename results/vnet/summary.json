@@ -5,7 +5,7 @@
   "params_total": 45717985,
   "params_trainable": 45717985,
   "peak_vram_mb": 3506.02,
-  "mean_inference_time_sec": 4.139433002818475,
+  "mean_inference_time_sec": 4.208816298669593,
   "mean_dice_pos_scans": 0.4963065800967358,
   "mean_iou_pos_scans": 0.39893157243476074,
   "mean_hd95_mm_pos_scans": 110.76806465993847,

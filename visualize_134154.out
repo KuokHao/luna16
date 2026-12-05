@@ -1,0 +1,40 @@
+=== Running evaluation.py for vnet to generate nodule_hits.csv ===
+Train: 712 | Val: 88 | Test: 88
+[vnet] Saved results to /tia/lab-share/u5619062/LUNA16/luna16/results/vnet
+  Approximate CPM: 0.6354 | Dice: 0.4963 | IoU: 0.3989 | HD95: 110.77 mm
+  F1@0.5: 0.4568 | Sens@0.5: 0.7048 | FP/scan@0.5: 1.65
+=== Running evaluation.py for mednext to generate nodule_hits.csv ===
+Train: 712 | Val: 88 | Test: 88
+[mednext] Saved results to /tia/lab-share/u5619062/LUNA16/luna16/results/mednext
+  Approximate CPM: 0.7320 | Dice: 0.5751 | IoU: 0.4707 | HD95: 79.91 mm
+  F1@0.5: 0.6015 | Sens@0.5: 0.7619 | FP/scan@0.5: 0.92
+=== Running evaluation.py for swinunetr to generate nodule_hits.csv ===
+Train: 712 | Val: 88 | Test: 88
+[swinunetr] Saved results to /tia/lab-share/u5619062/LUNA16/luna16/results/swinunetr
+  Approximate CPM: 0.4789 | Dice: 0.2219 | IoU: 0.1470 | HD95: 215.85 mm
+  F1@0.5: 0.0887 | Sens@0.5: 0.8095 | FP/scan@0.5: 19.61
+=== Running evaluation.py for vista3d to generate nodule_hits.csv ===
+Train: 712 | Val: 88 | Test: 88
+[vista3d] Saved results to /tia/lab-share/u5619062/LUNA16/luna16/results/vista3d
+  Approximate CPM: 0.7156 | Dice: 0.5798 | IoU: 0.4849 | HD95: 80.16 mm
+  F1@0.5: 0.5480 | Sens@0.5: 0.7333 | FP/scan@0.5: 1.12
+=== Selecting representative qualitative cases ===
+Selected 6 qualitative cases -> /tia/lab-share/u5619062/LUNA16/luna16/results/selected_cases.json
+         case_id  diameter_mm vnet mednext swinunetr vista3d                          title
+         all_hit        24.20  HIT     HIT       HIT     HIT            All 4 Hit (24.2 mm)
+        all_miss         3.00 MISS    MISS      MISS    MISS            All 4 Miss (3.0 mm)
+ top_models_only         6.68 MISS     HIT      MISS     HIT     MedNeXt/VISTA Hit (6.7 mm)
+mednext_vs_vista         6.71 MISS    MISS      MISS     HIT     VISTA3D Advantage (6.7 mm)
+    baseline_hit         3.37 MISS    MISS       HIT    MISS        V-Net/Swin Hit (3.4 mm)
+        fp_mimic         5.89   FP      FP        FP      FP False Positive Mimic (~5.9 mm)
+=== Rendering qualitative CT slice figures ===
+Train: 712 | Val: 88 | Test: 88
+Loading 5 unique CT scan(s) with `val_transforms`...
+Running sliding-window inference for [vnet] on 5 scan(s)...
+Running sliding-window inference for [mednext] on 5 scan(s)...
+Running sliding-window inference for [swinunetr] on 5 scan(s)...
+Running sliding-window inference for [vista3d] on 5 scan(s)...
+Saved main grid -> /tia/lab-share/u5619062/LUNA16/luna16/results/figures/qualitative_comparison.pdf
+Saved main grid -> /tia/lab-share/u5619062/LUNA16/luna16/results/figures/qualitative_comparison.png
+Saved 3-plane orthogonal figure -> /tia/lab-share/u5619062/LUNA16/luna16/results/figures/orthogonal_views.pdf
+Saved 3-plane orthogonal figure -> /tia/lab-share/u5619062/LUNA16/luna16/results/figures/orthogonal_views.png
