@@ -1,0 +1,35 @@
+{
+  "model_name": "mednext",
+  "num_test_scans": 88,
+  "total_gt_nodules": 105,
+  "params_total": 10511781,
+  "params_trainable": 10511268,
+  "peak_vram_mb": 4446.33,
+  "mean_inference_time_sec": 7.7748490586355645,
+  "mean_dice_pos_scans": 0.5750729231384851,
+  "mean_iou_pos_scans": 0.4707208486052893,
+  "mean_hd95_mm_pos_scans": 79.91432258895799,
+  "hd95_undefined_positive_scans": 8,
+  "cpm": 0.7319727891156463,
+  "cpm_method": "Approximate: mask-derived nodules; irrelevant findings are not excluded.",
+  "lesion_candidate_threshold": 0.1,
+  "froc_sensitivity_at_fp": {
+    "0.125": 0.4666666666666667,
+    "0.25": 0.5142857142857142,
+    "0.5": 0.6571428571428571,
+    "1.0": 0.7714285714285715,
+    "2.0": 0.9047619047619048,
+    "4.0": 0.9047619047619048,
+    "8.0": 0.9047619047619048
+  },
+  "lesion_metrics_at_0.5": {
+    "threshold": 0.5,
+    "tp": 80,
+    "fp": 81,
+    "fn": 25,
+    "sensitivity": 0.7619047619047619,
+    "precision": 0.4968944099378882,
+    "f1": 0.6015037593984962,
+    "fps_per_scan": 0.9204545454545454
+  }
+}
