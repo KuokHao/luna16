@@ -3,7 +3,12 @@
 *.zip
 *.pt
 *.pth
+*.err
+*.out
+*.pyc
+logs/
 sample_data/
 __pycache__/
 .venv/
 venv/
+.DS_Store

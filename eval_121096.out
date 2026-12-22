@@ -1,4 +1,0 @@
-Train: 712 | Val: 88 | Test: 88
-[vnet] Saved results to /tia/lab-share/u5619062/LUNA16/luna16/results/vnet
-  Approximate CPM: 0.0496 | Dice: 0.2681 | IoU: 0.1869 | HD95: 187.35 mm
-  F1@0.5: 0.0592 | Sens@0.5: 0.5524 | FP/scan@0.5: 20.41

@@ -1,4 +1,0 @@
-Train: 712 | Val: 88 | Test: 88
-[mednext] Saved results to /tia/lab-share/u5619062/LUNA16/luna16/results/mednext
-  Approximate CPM: 0.7320 | Dice: 0.5751 | IoU: 0.4707 | HD95: 79.91 mm
-  F1@0.5: 0.6015 | Sens@0.5: 0.7619 | FP/scan@0.5: 0.92

@@ -1,4 +1,0 @@
-Train: 712 | Val: 88 | Test: 88
-[swinunetr] Saved results to /tia/lab-share/u5619062/LUNA16/luna16/results/swinunetr
-  Approximate CPM: 0.4871 | Dice: 0.2784 | IoU: 0.1853 | HD95: 213.27 mm
-  F1@0.5: 0.1283 | Sens@0.5: 0.8476 | FP/scan@0.5: 13.56

@@ -1,5 +1,0 @@
-Train: 712 | Val: 88 | Test: 88
-Loaded real batch: (8, 1, 96, 96, 96) AMP: torch.bfloat16
-encoder trainable: False loss: 1.0291959047317505
-encoder trainable: True loss: 0.9411188960075378
-GPU preflight passed
